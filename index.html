@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Выбор квартир - Обыденский №1</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container container--wrapper">
+      <button class="header-btn header__button-burger" type="button" aria-label="Открыть меню">
+        <svg class="header__icon-burger" width="44" height="10" aria-hidden="true">
+          <use xlink:href="images/sprite.svg#icon-burger"></use>
+        </svg>
+      </button>
+      <div class="header__toggle-group">
+        <button class="header-btn header__btn-settings header-btn--visual-choice" type="button" aria-label="Кнопка визуального выбора">
+          <svg class="icon-btn-visual" width="22" height="18" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-build"></use>
+          </svg>
+          Визуальный выбор</button>
+        <button class="header-btn header__btn-settings header-bth--setting-choice header__btn-settings--active" type="button" aria-label="Кнопка выбора по параметрам">
+          <svg class="icon-btn-settings" width="20" height="15" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-setting"></use>
+          </svg>
+          По параметрам</button>
+      </div>
+      <div class="header__group-btn">
+        <button class="header-btn header__btn-lang" type="button" aria-label="Английский язык">En</button>
+        <button class="header-btn header__btn-count" type="button" aria-label="Счетчик выбранных квартир"> 
+          <svg class="header__icon-counter" width="24" height="22" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-like"></use>
+          </svg>
+          <span class="header__btn-count-text">1</span>
+        </button>
+        <a class="header__link" href="#">+7 495 324 80 10</a>
+      </div>
+      
+    </div>
+  </header>
+
+<main>
+  <section class="catalog">
+    <div class="container">
+      <h1 class="visually-hidden">Подбор квартиры по параметрам</h1>
+      <div class="filter catalog__inner"> 
+        <!-- Форма фильтрации -->
+         <form class="filter__form" action="#" method="POST">
+          <div class="filter__header">
+            <span class="filter__text">Показано 6 из 9</span>
+            <button class="filter__btn-reset" type="reset" aria-label="Сбросить фильтр">сбросить
+              <svg class="icon-filter-reset" width="13" height="13" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#icon-axis"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="filter__custom-block filter__currency">
+            <span class="filter__title">Валюта</span>
+            <div class="filter__currency-value">
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="currency" id="ruble" value="ruble" checked>
+                <label class="custom-radio__label" for="ruble">₽</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="currency" id="dollar" value="dollar">
+                <label class="custom-radio__label" for="dollar">$</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="currency" id="euro"  value="euro">
+                <label class="custom-radio__label" for="euro">€</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block custom-checkbox filter__reserve">
+            <input class="custom-checkbox__field visually-hidden" type="checkbox" name="reservation" id="reservation" checked>
+            <label class="custom-checkbox__label" for="reservation">Скрыть забронированные</label>
+          </div>
+          <div class="filter__custom-block filter__number-apart">
+            <span class="filter__title">Номер квартиры</span>
+            <div class="custom-input">
+              <input class="custom-input__field" type="text" name="number-apart" placeholder="Введите номер">
+            <svg class="custom-input__icon" width="16" height="18" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-key"></use>
+            </svg>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__rooms">
+            <span class="filter__title">Количество спален</span>
+            <div class="filter__rooms-value">
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="rooms" id="one-room" value="one-room">
+                <label class="custom-radio__label" for="one-room">1</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="rooms" id="two-room" value="two-room">
+                <label class="custom-radio__label" for="two-room">2</label>
+              </div>
+              <div class="custom-radio ">
+                <input class="custom-radio__field visually-hidden" type="radio" name="rooms" id="three-room" value="three-room" checked>
+                <label class="custom-radio__label" for="three-room">3</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="rooms" id="four-room" value="four-room">
+                <label class="custom-radio__label" for="four-room">4</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="rooms" id="five-room" value="five-room">
+                <label class="custom-radio__label" for="five-room">5</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__type-house">
+            <span class="filter__title">Тип</span>
+            <div class="filter__type-house-value">
+              <div class="custom-radio ">
+                <input class="custom-radio__field visually-hidden" type="radio" name="house" id="apartment" value="apartment" checked>
+                <label class="custom-radio__label" for="apartment">Квартира</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="house" id="penthouse" value="penthouse">
+                <label class="custom-radio__label" for="penthouse">Пентхаус</label>
+              </div>
+              <div class="custom-radio custom-radio--apart">
+                <input class="custom-radio__field visually-hidden" type="radio" name="house" id="villa" value="villa">
+                <label class="custom-radio__label" for="villa">Вилла</label>
+              </div>
+            </div>
+            <button class="filter__btn-modal button-modal button-modal--active header-btn" type="button" aria-label="Показать выбранные квартиры">
+              Показать 4 квартиры
+            </button>
+          </div>
+          <div class="filter__custom-block filter__size-apart">
+            <span class="filter__title">Размер</span>
+            <div class="filter__size-apart-value">
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="size-apart" id="size-s" value="size-s" >
+                <label class="custom-radio__label" for="size-s">S</label>
+              </div>
+              <div class="custom-radio ">
+                <input class="custom-radio__field visually-hidden" type="radio" name="size-apart" id="size-m" value="size-m" checked>
+                <label class="custom-radio__label" for="size-m">M</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="size-apart" id="size-l" value="size-l" >
+                <label class="custom-radio__label" for="size-l">L</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="size-apart" id="size-xl" value="size-xl" >
+                <label class="custom-radio__label" for="size-xl">XL</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__floor-apart">
+            <span class="filter__title">Этаж</span>
+            <div class="filter__floor-apart-value">
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="floor-apart" id="first" value="first" >
+                <label class="custom-radio__label" for="first">1</label>
+              </div>
+              <div class="custom-radio ">
+                <input class="custom-radio__field visually-hidden" type="radio" name="floor-apart" id="second" value="second" >
+                <label class="custom-radio__label" for="second">2</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="floor-apart" id="third" value="third" >
+                <label class="custom-radio__label" for="third">3</label>
+              </div>
+              <div class="custom-radio">
+                <input class="custom-radio__field visually-hidden" type="radio" name="floor-apart" id="fourth" value="fourth" >
+                <label class="custom-radio__label" for="fourth">4</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__advantage">
+            <span class="filter__title">Преимущества</span>
+            <div class="filter__advantage-wrapper filter-grid">
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="fireplace" id="fireplace" checked>
+                <label class="custom-checkbox__label" for="fireplace">Камин</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="two-floor" id="two-floor" disabled>
+                <label class="custom-checkbox__label" for="two-floor">Двухэтажная</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="pool" id="pool">
+                <label class="custom-checkbox__label" for="pool">Бассейн</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="three-floor" id="three-floor">
+                <label class="custom-checkbox__label" for="three-floor">Трехэтажная</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="terrace" id="terrace">
+                <label class="custom-checkbox__label" for="terrace">Терраса</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__balcony">
+            <span class="filter__title">Балконы</span>
+            <div class="filter__balcony-wrapper filter-grid">
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="close-balcony" id="close-balcony">
+                <label class="custom-checkbox__label" for="close-balcony">Лоджия</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="open-balcony" id="open-balcony">
+                <label class="custom-checkbox__label" for="open-balcony">Балкон</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="no-balcony" id="no-balcony">
+                <label class="custom-checkbox__label" for="no-balcony">Нет балкона</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__layout">
+            <span class="filter__title">Планировка</span>
+            <div class="filter__layout-wrapper filter-grid">
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="line-layout" id="line-layout">
+                <label class="custom-checkbox__label" for="line-layout">Линейная</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="wide-layout" id="wide-layout">
+                <label class="custom-checkbox__label" for="wide-layout">Распашная</label>
+              </div>
+            </div>
+          </div>
+          <div class="filter__custom-block filter__orientation">
+            <span class="filter__title">Ориентация по сторонам света</span>
+            <div class="filter__orientation-wrapper filter-grid">
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="northeast" id="northeast" disabled>
+                <label class="custom-checkbox__label" for="northeast">Северо-восток</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="east" id="east">
+                <label class="custom-checkbox__label" for="east">Восток</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="southeast" id="southeast">
+                <label class="custom-checkbox__label" for="southeast">Юго-восток</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="south" id="south">
+                <label class="custom-checkbox__label" for="south">Юг</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="southwest" id="southwest">
+                <label class="custom-checkbox__label" for="southwest">Юго-запад</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="west" id="west" disabled>
+                <label class="custom-checkbox__label" for="west">Запад</label>
+              </div>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" name="northwest" id="northwest">
+                <label class="custom-checkbox__label" for="northwest">Северо-запад</label>
+              </div>
+            </div>
+          </div>
+          <button class="filter__button" type="submit" aria-label="Применить фильтр">Применить фильтр</button>
+         </form>
+
+        <!-- Список с карточками -->
+        <ul class="catalog-list">
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №18</h2>
+                  <img class="catalog-card__pic" src="images/plan-18.jpg" width="220" height="205" alt="Планировка квартиры №18">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--green">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">1</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">S</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">1</span>
+                      </div>
+                    </li>
+                  </ul>
+                 <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-plus"></use>
+                </svg>
+                </div>
+               
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">77</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">3 087 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">236 480 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button" type="button" aria-label="Добавить в избранное">
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+         
+          </li>
+
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №19</h2>
+                  <img class="catalog-card__pic" src="images/plan-19.jpg" width="220" height="205" alt="Планировка квартиры №19">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--yellow">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">2</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">M</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">1</span>
+                      </div>
+                    </li>
+                  </ul>
+                  <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-plus"></use>
+                  </svg>
+                </div>
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">92</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">3 087 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">372 350 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button catalog-button--clicked " type="button" aria-label="Добавить в избранное" >
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+          </li>
+
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №24</h2>
+                  <img class="catalog-card__pic" src="images/plan-24.jpg" width="220" height="205" alt="Планировка квартиры №24">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--blue">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">3</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">XXL</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">5</span>
+                      </div>
+                    </li>
+                  </ul>
+                  <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-plus"></use>
+                  </svg>
+                </div>
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">169</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">3 087 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">601 450 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button" type="button" aria-label="Добавить в избранное">
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+          </li>
+
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №23</h2>
+                  <img class="catalog-card__pic" src="images/plan-23.jpg" width="220" height="205" alt="Планировка квартиры №23">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--violet">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">4</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">M</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">4</span>
+                      </div>
+                    </li>
+                  </ul>
+                  <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-plus"></use>
+                  </svg>
+                </div>
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">232</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">2 560 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">594 960 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button" type="button" aria-label="Добавить в избранное">
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+          </li>
+
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №31</h2>
+                  <img class="catalog-card__pic" src="images/plan-31.jpg" width="220" height="205" alt="Планировка квартиры №31">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--blue">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">3</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">XXL</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">5</span>
+                      </div>
+                    </li>
+                  </ul>
+                  <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-plus"></use>
+                  </svg>
+                </div>
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">279</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">3 022 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">843 440 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button" type="button" aria-label="Добавить в избранное">
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+          </li>
+
+          <li class="catalog-list__item">
+            <div class="catalog-card">
+              <a class="catalog-card__inner" href="#" aria-label="Переход на страницу квартиры">
+                <div class="catalog-card__top">
+                  <h2 class="catalog-card__title">Квартира №5</h2>
+                  <img class="catalog-card__pic" src="images/plan-5.jpg" width="220" height="205" alt="Планировка квартиры №5">
+                  <ul class="catalog-card__parameters">
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card parameter-card--blue">
+                        <p class="parameter-card__title">Кол-во спален</p>
+                        <span class="parameter-card__value">3</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Размер</p>
+                        <span class="parameter-card__value">XL</span>
+                      </div>
+                    </li>
+                    <li class="catalog-card__parameters-item">
+                      <div class="parameter-card">
+                        <p class="parameter-card__title">Этаж</p>
+                        <span class="parameter-card__value">1</span>
+                      </div>
+                    </li>
+                  </ul>
+                  <svg class="catalog-card__plus-icon" width="60" height="60" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-plus"></use>
+                  </svg>
+                </div>
+                <div class="catalog-card__footer">
+                  <div class="catalog-card__area">
+                    <p class="catalog-card__subtitle">Площадь</p>
+                    <p class="catalog-card__area-value"><span class="catalog-card__area-count">497</span> кв. м</p>
+                  </div>
+                  <div class="catalog-card__price-block">
+                    <p class="catalog-card__price">1 883 000 ₽/кв. м</p>
+                    <p class="catalog-card__price-total">910 380 000 ₽</p>
+                  </div>
+                </div>
+              </a>
+              <button class="catalog-card__btn catalog-button" type="button" aria-label="Добавить в избранное">
+                <svg class="catalog-button__like" width="24" height="22" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-like"></use>
+                </svg>
+              </button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+</body>
+
+</html>

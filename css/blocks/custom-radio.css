@@ -1,0 +1,64 @@
+.custom-radio {
+    border: 1px solid #ad8361;
+}
+
+.custom-radio:not(:last-child) {
+    border-right: none;
+}
+
+.filter__type-house-value .custom-radio {
+    border: 1px solid #ad8361;
+}
+
+.filter__type-house-value > .custom-radio:first-child {
+    border-right: none;
+}
+
+.filter__type-house-value > .custom-radio:last-child {
+    border-top: none;
+}
+
+.custom-radio--apart {
+    grid-column: 1/3;
+}
+
+.custom-radio:has(.custom-radio__field[disabled]) {
+    border-color: rgba(173, 131, 97, 0.5);
+}
+
+.custom-radio__label {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 20px;
+    width: 100%;
+    min-height: 100%;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    color: #ad8361;
+    background: transparent;
+    cursor: pointer;
+    transition: color 0.3s, background 0.3s;
+}
+
+
+.custom-radio__field:checked + .custom-radio__label {
+    color: #fff;
+    background: #ad8361;
+}
+
+.custom-radio__label:hover {
+    color: #090909;
+}
+
+.custom-radio__field:focus-visible + .custom-radio__label {
+    outline: none;
+    background: #efede7;
+    color: #ad8361;
+}
+
+.custom-radio__field[disabled] + .custom-radio__label {
+    color: rgba(173, 131, 97, 0.5);
+}

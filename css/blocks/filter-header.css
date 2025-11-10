@@ -1,0 +1,59 @@
+.filter__header {
+    display: grid;
+    grid-template-columns: 107px 107px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.filter__btn-reset,
+.filter__button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.filter__text,
+.filter__btn-reset {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+    letter-spacing: -0.04em;
+}
+
+.filter__title {
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+}
+
+.filter__btn-reset {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-transform: uppercase;
+    fill:  #090909;
+    gap: 12px;
+}
+
+.filter__btn-reset,
+.filter__btn-reset svg {
+    transition: color .3s, stroke .3s;
+}
+.icon-filter-reset {
+    stroke:  #090909
+}
+.filter__btn-reset:hover,
+.filter__btn-reset:focus-visible {
+    color: rgba(173, 131, 97, 1);
+}
+.filter__btn-reset:hover svg,
+.filter__btn-reset:focus-visible svg {
+    stroke:  #AD8361
+}
+
+.filter__btn-reset:focus-visible {
+    outline: none;
+}

@@ -1,0 +1,44 @@
+.custom-input {
+    position: relative;
+    width: 100%;
+}
+.custom-input__field {
+    padding: 4px 20px 4px 0;
+    width: 100%;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    background: transparent;
+    color:  #090909;
+    user-select: none;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid rgba(9, 9, 9, 0.15);
+    transition: border-color .3s;
+}
+
+.custom-input__field::placeholder {
+    color: rgba(9, 9, 9, 0.5);
+}
+
+.custom-input__icon {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    fill: #AD8361;
+}
+
+.custom-input__field:hover,
+.custom-input__field:focus-visible {
+    outline: none;
+    border-color: #AD8361;
+}
+.custom-input__field[disabled] {
+    color: rgba(9, 9, 9, 0.3);
+    border-color: rgba(9, 9, 9, 0.3);
+}
+.custom-input__field[disabled] ~ .custom-input__icon {
+    fill: rgba(173, 131, 97, 0.5);
+}

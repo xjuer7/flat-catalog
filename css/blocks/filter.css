@@ -1,0 +1,85 @@
+.filter {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    grid-template-rows: 20px auto 33px;
+    column-gap: 58px;
+    margin-bottom: 51px;
+    align-items: start;
+}
+
+.filter__form {
+    display: grid;
+    row-gap: 22px;
+    grid-row: 1 / 4;
+}
+
+.filter__custom-block {
+    display: grid;
+    align-items: center;
+    row-gap: 18px;
+}
+
+.filter__currency-value {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) ;
+    gap: 0px;
+}
+
+.filter__rooms-value {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) ;
+}
+.filter__type-house {
+    position: relative;
+}
+
+.filter__type-house-value {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.filter__size-apart-value, 
+.filter__floor-apart-value {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.filter__floor-apart-value  {
+    row-gap: 13px;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 16px;
+}
+
+.filter__button {
+    width: 100%;
+    max-height: 38px;
+    padding: 12px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    color:  #AD8361;
+    border: 1px solid #AD8361;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: color .3s, background .3s;
+}
+
+.filter__button:hover,
+.filter__button:focus-visible {
+    outline: none;
+    background:  #AD8361;
+    color: #fff;
+}
+
+.filter__button[disabled] {
+    border-color: rgba(173, 131, 97, 0.5);
+    background: rgba(243, 243, 243, 0.5);
+    color: rgba(173, 131, 97, 0.5);
+}
+
+

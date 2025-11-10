@@ -1,0 +1,35 @@
+.catalog-button {
+	z-index: 2;
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 36px;
+	height: 36px;
+	padding: 0;
+	line-height: 0;
+	fill: transparent;
+	background-color: initial;
+	border: none;
+	border-radius: 0;
+	cursor: pointer;
+}
+
+.catalog-button__like {
+	transition: fill .3s;
+}
+
+.catalog-button:hover svg{
+	fill:  rgba(239, 237, 231, 1);
+}
+
+.catalog-button:focus-visible {
+	outline: none;
+}
+.catalog-button:focus-visible svg {
+	fill:#AC8361;
+}
+
+.catalog-button--clicked svg {
+	fill:#AC8361;
+}
+

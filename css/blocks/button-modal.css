@@ -1,0 +1,48 @@
+
+.button-modal {
+    position: absolute;
+    right: -55%;
+    top: 30%;
+    padding: 12px 16px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    background-color: #fff;
+    color: #AD8361;
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.2);
+    z-index: 30;
+    transition: color .3s, background .3s;
+    cursor: pointer;
+    opacity: 0;
+}
+
+.button-modal:before {
+    position: absolute;
+    content: ''; 
+    left: -12%;
+    bottom: 50%;
+    border: 10px solid transparent;
+    border-top: 15px solid #fff;
+    transform: translateY(50%) rotate(90deg);
+    transition: border-top-color .3s;
+}
+
+.button-modal:hover,
+.button-modal:focus-visible{
+    background-color: #AD8361;
+    color: #fff
+}
+
+.button-modal:hover:before,
+.button-modal:focus-visible:before {
+    border-top-color:  #AD8361;
+}
+
+.button-modal--active {
+    opacity: 1;
+}
+
+.button-modal:focus-visible {
+    outline: none;
+}
